@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    text-align: center;
+    background-color: #1b244a;
+}
+
+.score {
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    background: #0a0001;
+    font-size: 90px;
+    color: #F94F6D;
+    width: 120px;
+    margin: 20px;
+    margin-top: 5px;
+    padding: 20px;
+    padding-bottom: 10px;
+
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.btn {
+    display : flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    background: none;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    color: white;
+    border: 1px solid white;
+    border-radius: 6px;
+    padding: 10px;
+}
+
+.title{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;        
+    color: #EEEEEE;       
+    font-size: 40px;    
+    margin-bottom: 0px;
+}
+
+.reset-btn {
+    background-color: #F94F6D; 
+    color: #1B244A;           
+    border: 2px solid white;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 20px;        
+}
+
+.reset-btn:hover {
+    background-color: #D63D5A; 
+}
